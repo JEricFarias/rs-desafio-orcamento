@@ -1,0 +1,6 @@
+export enum Status {
+  RASCUNHO = "RASCUNHO",
+  ENVIADO = "ENVIADO",
+  APROVADO = "APROVADO",
+  RECUSADO = "RECUSADO",
+}

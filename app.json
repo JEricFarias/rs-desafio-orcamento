@@ -2,6 +2,20 @@
   "expo": {
     "name": "orcamentodeservico",
     "slug": "orcamentodeservico",
-    "version": "1.0.0"
+    "version": "1.0.0",
+    "plugins": [
+      [
+        "expo-font",
+        {
+          "fonts": [
+            "node_modules/@expo-google-fonts/lato/700Bold/Lato_700Bold.ttf",
+            "node_modules/@expo-google-fonts/lato/400Regular/Lato_400Regular.ttf"
+          ]
+        }
+      ]
+    ],
+    "android": {
+      "package": "com.anonymous.orcamentodeservico"
+    }
   }
 }
